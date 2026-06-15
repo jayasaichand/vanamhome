@@ -1,0 +1,241 @@
+import { Product } from '../models/product.model';
+
+export const PLACEHOLDER_PRODUCTS: Product[] = [
+  {
+    id: '1',
+    slug: 'organic-tomato-seed-pack',
+    name: 'Organic Tomato Seed Pack',
+    description:
+      'Heirloom tomato seeds perfect for home gardens. Includes 30 seeds of three varieties: Cherry, Roma, and Beefsteak. Non-GMO and organically sourced. Plant in spring after last frost for a bountiful summer harvest.',
+    shortDescription: 'Heirloom tomato seeds — Cherry, Roma & Beefsteak varieties.',
+    price: 8.99,
+    category: 'Seeds',
+    imageUrl: 'https://images.unsplash.com/photo-1592419044706-39796d40f98c?w=600&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: '2',
+    slug: 'pruning-shears-stainless-steel',
+    name: 'Pruning Shears — Stainless Steel',
+    description:
+      'Professional-grade bypass pruning shears with ergonomic grip and sharp stainless steel blades. Ideal for trimming roses, shrubs, and small branches up to ¾ inch. Includes safety lock and blade cover.',
+    shortDescription: 'Professional bypass shears for roses, shrubs & small branches.',
+    price: 24.99,
+    category: 'Tools',
+    imageUrl: 'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: '3',
+    slug: 'terracotta-planter-set',
+    name: 'Terracotta Planter Set (3-pack)',
+    description:
+      'Classic terracotta pots in 6", 8", and 10" sizes. Natural clay promotes healthy root development with excellent drainage. Perfect for herbs, succulents, and indoor plants.',
+    shortDescription: 'Classic terracotta pots in 6", 8" and 10" sizes.',
+    price: 29.99,
+    category: 'Pots & Planters',
+    imageUrl: 'https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=600&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: '4',
+    slug: 'all-purpose-compost-mix',
+    name: 'All-Purpose Compost Mix',
+    description:
+      'Rich organic compost blend enriched with worm castings and aged bark. Improves soil structure, retains moisture, and feeds plants naturally. 20 lb bag covers approximately 4 sq ft.',
+    shortDescription: 'Rich organic compost with worm castings — 20 lb bag.',
+    price: 14.99,
+    category: 'Soil & Fertilizer',
+    imageUrl: 'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: '5',
+    slug: 'gardening-gloves-thorn-proof',
+    name: 'Gardening Gloves — Thorn Proof',
+    description:
+      'Heavy-duty gauntlet-style gloves with reinforced palms and extended cuffs. Puncture-resistant material protects hands while pruning roses and handling thorny plants. Breathable and washable.',
+    shortDescription: 'Thorn-proof gauntlet gloves with reinforced palms.',
+    price: 18.99,
+    category: 'Gloves & Gear',
+    imageUrl: 'https://images.unsplash.com/photo-1466692476866-aef1dfb1e735?w=600&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: '6',
+    slug: 'watering-can-2-gallon',
+    name: 'Watering Can — 2 Gallon',
+    description:
+      'Galvanized steel watering can with removable rose sprinkler head. Long spout reaches hanging baskets and back-row plants. Rust-resistant finish with comfortable handle.',
+    shortDescription: 'Galvanized 2-gallon can with removable rose sprinkler.',
+    price: 32.99,
+    category: 'Tools',
+    imageUrl: 'https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=600&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: '7',
+    slug: 'herb-starter-kit',
+    name: 'Herb Starter Kit (Basil, Mint, Cilantro)',
+    description:
+      'Everything you need to start an herb garden: three seed packets, biodegradable pots, peat pellets, and a beginner guide. Grow fresh basil, mint, and cilantro on your windowsill or patio.',
+    shortDescription: 'Basil, mint & cilantro kit with pots and peat pellets.',
+    price: 19.99,
+    category: 'Seeds',
+    imageUrl: 'https://images.unsplash.com/photo-1463936575829-25148e1db1b8?w=600&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: '8',
+    slug: 'raised-bed-soil-blend',
+    name: 'Raised Bed Soil Blend',
+    description:
+      'Premium mix designed specifically for raised garden beds. Combines topsoil, compost, and perlite for optimal drainage and nutrition. 40 lb bag fills a 4×4 ft bed 2 inches deep.',
+    shortDescription: 'Premium mix for raised beds — 40 lb bag.',
+    price: 22.99,
+    category: 'Soil & Fertilizer',
+    imageUrl: 'https://images.unsplash.com/photo-1592150621744-626877a4f237?w=600&h=400&fit=crop',
+    inStock: false,
+  },
+  {
+    id: '9',
+    slug: 'hand-trowel-fork-set',
+    name: 'Hand Trowel & Fork Set',
+    description:
+      'Essential hand tools with ash wood handles and rust-resistant stainless steel heads. Trowel for planting and transplanting; fork for loosening soil and removing weeds. Hang-hole for easy storage.',
+    shortDescription: 'Ash-handled trowel and fork with stainless steel heads.',
+    price: 16.99,
+    category: 'Tools',
+    imageUrl: 'https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=600&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: '10',
+    slug: 'neem-oil-plant-spray',
+    name: 'Neem Oil Plant Spray',
+    description:
+      'Organic neem oil concentrate for natural pest control. Effective against aphids, whiteflies, and fungal diseases. Mix with water and spray on affected plants. 16 oz bottle makes 2 gallons.',
+    shortDescription: 'Organic neem oil concentrate — 16 oz bottle.',
+    price: 12.99,
+    category: 'Soil & Fertilizer',
+    imageUrl: 'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: '11',
+    slug: 'bamboo-plant-stakes',
+    name: 'Bamboo Plant Stakes (10-pack)',
+    description:
+      'Natural bamboo stakes in 3 ft length, ½ inch diameter. Support tomatoes, peas, and climbing flowers. Eco-friendly and biodegradable. Includes reusable ties.',
+    shortDescription: 'Natural 3 ft bamboo stakes with reusable ties.',
+    price: 9.99,
+    category: 'Tools',
+    imageUrl: 'https://images.unsplash.com/photo-1466692476866-aef1dfb1e735?w=600&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: '12',
+    slug: 'led-grow-light-desk',
+    name: 'LED Grow Light — Desk Size',
+    description:
+      'Full-spectrum LED grow light for indoor seedlings and houseplants. Adjustable gooseneck arm clips to any desk or shelf. Timer function with 3/9/12 hour settings. Energy efficient.',
+    shortDescription: 'Full-spectrum clip-on LED light with timer.',
+    price: 34.99,
+    category: 'Gloves & Gear',
+    imageUrl: 'https://images.unsplash.com/photo-1463936575829-25148e1db1b8?w=600&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: '13',
+    slug: 'sunflower-giant-seeds',
+    name: 'Giant Sunflower Seeds',
+    description:
+      'Grow stunning 10-foot sunflowers with this pack of 25 seeds. Attracts pollinators and birds to your garden. Easy to grow — great for kids and beginners.',
+    shortDescription: '25 giant sunflower seeds — grows up to 10 feet.',
+    price: 6.99,
+    category: 'Seeds',
+    imageUrl: 'https://images.unsplash.com/photo-1592419044706-39796d40f98c?w=600&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: '14',
+    slug: 'ceramic-self-watering-planter',
+    name: 'Ceramic Self-Watering Planter',
+    description:
+      'Modern ceramic planter with built-in water reservoir. Keeps soil consistently moist for up to two weeks. 8" diameter, ideal for ferns, pothos, and peace lilies.',
+    shortDescription: '8" ceramic planter with 2-week water reservoir.',
+    price: 38.99,
+    category: 'Pots & Planters',
+    imageUrl: 'https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=600&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: '15',
+    slug: 'knee-pads-garden-set',
+    name: 'Garden Knee Pads & Cushion Set',
+    description:
+      'Memory foam knee pads with adjustable straps plus a foldable garden cushion. Protect knees during planting and weeding. Water-resistant neoprene outer layer.',
+    shortDescription: 'Memory foam knee pads with foldable cushion.',
+    price: 21.99,
+    category: 'Gloves & Gear',
+    imageUrl: 'https://images.unsplash.com/photo-1466692476866-aef1dfb1e735?w=600&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: '16',
+    slug: 'liquid-seaweed-fertilizer',
+    name: 'Liquid Seaweed Fertilizer',
+    description:
+      'Organic liquid seaweed extract boosts plant growth and stress resistance. Suitable for vegetables, flowers, and houseplants. 32 oz concentrate — dilute 1 tbsp per gallon of water.',
+    shortDescription: 'Organic liquid seaweed extract — 32 oz concentrate.',
+    price: 17.99,
+    category: 'Soil & Fertilizer',
+    imageUrl: 'https://images.unsplash.com/photo-1592150621744-626877a4f237?w=600&h=400&fit=crop',
+    inStock: true,
+  },
+];
+
+export const CAROUSEL_SLIDES = [
+  {
+    id: 1,
+    title: 'Grow Your Dream Garden',
+    subtitle: 'Premium seeds, tools, and supplies for every gardener',
+    imageUrl: 'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1200&h=500&fit=crop',
+    cta: 'Shop Now',
+  },
+  {
+    id: 2,
+    title: 'Premium Seeds & Tools',
+    subtitle: 'Everything you need from planting to harvest',
+    imageUrl: 'https://images.unsplash.com/photo-1466692476866-aef1dfb1e735?w=1200&h=500&fit=crop',
+    cta: 'Browse Products',
+  },
+  {
+    id: 3,
+    title: 'Tips from Our YouTube Channel',
+    subtitle: 'Watch tutorials and grow alongside our community',
+    imageUrl: 'https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=1200&h=500&fit=crop',
+    cta: 'Watch Videos',
+  },
+  {
+    id: 4,
+    title: 'Spring Planting Season',
+    subtitle: 'Fresh arrivals for your raised beds and containers',
+    imageUrl: 'https://images.unsplash.com/photo-1463936575829-25148e1db1b8?w=1200&h=500&fit=crop',
+    cta: 'Explore Seeds',
+  },
+  {
+    id: 5,
+    title: 'Organic & Sustainable',
+    subtitle: 'Eco-friendly products for a greener garden',
+    imageUrl: 'https://images.unsplash.com/photo-1592150621744-626877a4f237?w=1200&h=500&fit=crop',
+    cta: 'Shop Organic',
+  },
+];
+
+export const SOCIAL_LINKS = [
+  { name: 'YouTube', url: 'https://youtube.com/@vanamhome', icon: 'youtube' },
+  { name: 'Instagram', url: 'https://instagram.com/vanamhome', icon: 'instagram' },
+  { name: 'Facebook', url: 'https://facebook.com/vanamhome', icon: 'facebook' },
+  { name: 'Pinterest', url: 'https://pinterest.com/vanamhome', icon: 'pinterest' },
+];
